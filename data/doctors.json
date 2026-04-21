@@ -207,7 +207,8 @@
     ],
     "booked_slots": {
       "22 April 2026": [
-        "9:00 AM"
+        "9:00 AM",
+        "5:00 PM"
       ]
     }
   },
@@ -587,7 +588,9 @@
       "Thu",
       "Fri"
     ],
-    "booked_slots": {}
+    "booked_slots": {
+      "24 April 2026": []
+    }
   },
   {
     "id": "D024",
